@@ -1,5 +1,19 @@
 [
   {
+    "source": "wind_vintage",
+    "event_type": "PRICE_DROP",
+    "old_price": "179000.00",
+    "new_price": "169000.00",
+    "price_delta": "-10000.00",
+    "old_status": "available",
+    "new_status": "available",
+    "details": {
+      "change_pct": -5.59,
+      "currency": "USD"
+    },
+    "detected_at": "2026-12-05T19:15:57.838156Z"
+  },
+  {
     "source": "nashville_watch",
     "event_type": "LISTED",
     "old_price": null,
@@ -23,19 +37,6 @@
     "details": {
       "title": "Audemars Piguet Complete Calendar in 18K Yellow Gold Unpolished",
       "brand": "Audemars Piguet"
-    }
-  },
-  {
-    "source": "wind_vintage",
-    "event_type": "LISTED",
-    "old_price": null,
-    "new_price": "129000.00",
-    "price_delta": null,
-    "old_status": null,
-    "new_status": "available",
-    "details": {
-      "title": "Rolex Sigma Dial Daytona Ref 6263",
-      "brand": "Rolex"
     }
   }
 ]

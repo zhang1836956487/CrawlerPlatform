@@ -1,5 +1,25 @@
 # CrawlerPlatform
 
+[![CI](https://github.com/zhang1836956487/CrawlerPlatform/actions/workflows/ci.yml/badge.svg)](https://github.com/zhang1836956487/CrawlerPlatform/actions/workflows/ci.yml)
+![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![Scrapy-Redis](https://img.shields.io/badge/Scrapy--Redis-Distributed-60A839)
+![FastAPI](https://img.shields.io/badge/FastAPI-Control%20Plane-009688?logo=fastapi&logoColor=white)
+![PostgreSQL 16](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
+
+**English** | [简体中文](./README.zh-CN.md)
+
+<details>
+<summary><strong>中文核心亮点速览（30 秒速读 / 点击展开）</strong></summary>
+
+- **双源合规分布式采集**：基于 `Scrapy-Redis` 同时承载 REST JSON API（WooCommerce）与 HTML/XPath（Squarespace）双范式，`ROBOTSTXT_OBEY = True` 礼貌抓取，多 Worker 共享 Redis 队列与指纹去重。
+- **生产级容错机制**：自定义下载中间件实现 `429/5xx` 指数退避 + **Redis ZSet 延迟重试队列** + **死信队列（DLQ）API 一键重放** + **Redis TTL 节点心跳监控**。
+- **PostgreSQL 三层数据建模**：`raw_snapshots`（SHA-256 哈希去重防膨胀）→ `watch_listings`（Pydantic v2 契约校验 + 联合唯一索引幂等 Upsert + 品牌/Ref./年份归一化）→ `listing_events`（新上架/降价/涨价/售罄变更雷达，线上已实测捕获单表直降 `$10,000` 调价事件）。
+- **2C2G 极限调优实测**：Docker 多阶段构建 + 5 容器硬性内存限额，在 2 vCPU / 2 GiB 云主机上**常驻仅 ~360–400 MB** 长期稳定运行；完整接入 `structlog`、Prometheus `/metrics` 与 GitHub Actions CI（`ruff` + `mypy` + `pytest` 契约测试）。
+- 完整中文说明请查看：[README.zh-CN.md](./README.zh-CN.md)
+
+</details>
+
 A production-grade, distributed luxury watch data ingestion and price-monitoring platform built with **Scrapy-Redis**, **Redis**, **PostgreSQL**, **FastAPI**, and **Docker Compose**.
 
 > **Background & Evolution**: Architecturally refactored from earlier single-machine watch collection scripts (`watch_scraper`, 2025) into a containerized, observable, multi-source distributed data engineering pipeline with strict data contracts, entity normalization, and price/availability change detection.
