@@ -6,6 +6,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-Control%20Plane-009688?logo=fastapi&logoColor=white)
 ![PostgreSQL 16](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)
 ![Docker Compose](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
+![License: MIT-NC](https://img.shields.io/badge/License-MIT--NC%20(Non--Commercial)-orange)
 
 **English** | [简体中文](./README.zh-CN.md)
 
@@ -95,3 +96,9 @@ curl -X POST http://127.0.0.1:8000/api/v1/jobs/trigger \
 ## Sanitized Sample Outputs
 
 See `docs/samples/` for sanitized normalized listing and change-event samples generated from live runs.
+
+---
+
+## License
+
+This project is licensed under the **MIT Non-Commercial License (MIT-NC)** — see [LICENSE](./LICENSE) for details. Free for personal, educational, research, and technical evaluation use; commercial use requires prior written permission from the author.

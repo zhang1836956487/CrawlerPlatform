@@ -15,7 +15,7 @@ RUN pip install --no-cache-dir uv
 
 COPY pyproject.toml ./
 COPY src/ ./src/
-COPY README.md ./
+COPY README.md LICENSE ./
 
 RUN uv venv /opt/venv && \
     VIRTUAL_ENV=/opt/venv uv pip install --no-cache .
