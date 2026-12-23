@@ -6,7 +6,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-Control%20Plane-009688?logo=fastapi&logoColor=white)
 ![PostgreSQL 16](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)
 ![Docker Compose](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
-![License: MIT-NC](https://img.shields.io/badge/License-MIT--NC%20(非商用)-orange)
+![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0%20(MIT%20%2B%20NO%20CLAUDE)-orange)
 
 [English](./README.md) | **简体中文**
 
@@ -91,4 +91,4 @@ curl -X POST http://127.0.0.1:8000/api/v1/jobs/trigger \
 
 ## 开源协议
 
-本项目采用 **MIT Non-Commercial License（MIT-NC，非商用协议）**，详见 [LICENSE](./LICENSE)。允许个人学习、研究与面试技术评估免费使用和修改；未经作者书面授权，禁止用于任何商业用途。
+本项目采用 **MIT + NO CLAUDE License（MITNC-1.0）**（`LicenseRef-MITNC-1.0`），详见 [LICENSE](./LICENSE)。

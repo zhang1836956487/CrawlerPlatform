@@ -6,7 +6,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-Control%20Plane-009688?logo=fastapi&logoColor=white)
 ![PostgreSQL 16](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)
 ![Docker Compose](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
-![License: MIT-NC](https://img.shields.io/badge/License-MIT--NC%20(Non--Commercial)-orange)
+![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0%20(MIT%20%2B%20NO%20CLAUDE)-orange)
 
 **English** | [简体中文](./README.zh-CN.md)
 
@@ -101,4 +101,4 @@ See `docs/samples/` for sanitized normalized listing and change-event samples ge
 
 ## License
 
-This project is licensed under the **MIT Non-Commercial License (MIT-NC)** — see [LICENSE](./LICENSE) for details. Free for personal, educational, research, and technical evaluation use; commercial use requires prior written permission from the author.
+This project is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** (`LicenseRef-MITNC-1.0`) — see [LICENSE](./LICENSE) for full terms.
